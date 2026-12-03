@@ -1,3 +1,5 @@
+> **Moved.** This is an old copy. The maintained project is [RustingStudio/RustingBrain](https://github.com/RustingStudio/RustingBrain).
+
 # RustingBrain
 
 RustingBrain is a small neural-network library for learning how inference and
